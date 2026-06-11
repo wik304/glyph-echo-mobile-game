@@ -42,9 +42,9 @@ The project was created with a focus on smooth animations, satisfying game feel,
 
 <div align="center">
   <!-- It's best to put 3 phone screenshots side-by-side or a short GIF -->
-  <img src="screen1" width="30%" alt="Menu screen">
-  <img src="screen2" width="30%" alt="Gameplay 1">
-  <img src="screen3" width="30%" alt="Gameplay 2">
+  <img src="screen1.png" width="30%" alt="Menu screen">
+  <img src="screen2.png" width="30%" alt="Gameplay 1">
+  <img src="screen3.png" width="30%" alt="Gameplay 2">
 </div>
 
 ---
