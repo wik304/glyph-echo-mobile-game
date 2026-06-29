@@ -47,6 +47,14 @@ The project was created with a focus on smooth animations, satisfying game feel,
   <img src="screen3.png" width="30%" alt="Gameplay 2">
 </div>
 
+<div align="center">
+  <img src="glyph_echo_game_screens/1.png" width="19%" alt="Menu Screen">
+  <img src="glyph_echo_game_screens/2.png" width="19%" alt="Color Picker">
+  <img src="glyph_echo_game_screens/3.png" width="19%" alt="Daily Challenge Screen">
+  <img src="glyph_echo_game_screens/4.png" width="19%" alt="Daily Calendar Screen">
+  <img src="glyph_echo_game_screens/5.png" width="19%" alt="Shop Screen">
+</div>
+
 ---
 
 ## 🛠 Tech Stack
